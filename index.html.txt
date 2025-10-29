@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utkarsha Bisen - E&TC Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="#home" class="nav-logo">Utkarsha Bisen</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="container">
+        <div class="home-content">
+            <h1>Hi, I'm Utkarsha Bisen</h1>
+            <h3>Electronics & Telecommunication Engineer</h3>
+            <p>Passionate about building innovative projects in embedded systems, automation, and IoT.</p>
+            <a href="#projects" class="btn">View My Projects</a>
+        </div>
+        <div class="home-image">
+            <img src="Utkarsha pp.jpg" alt="Utkarsha Bisen">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>
+                    I am a dedicated Electronics and Telecommunication Engineering student with a strong hands-on-projects approach to learning. My work focuses on practical solutions using Arduino, MATLAB/Simulink, and various sensors to solve real-world problems in areas like flood mitigation, robotics, and home security.
+                </p>
+                <ul>
+                    <li><strong>Name:</strong> Utkarsha Bisen</li>
+                    <li><strong>Branch:</strong> Electronics & Telecommunication Engineering</li>
+                    <li><strong>PRN:</strong> 123B1E017</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>🚗 Smart Water-Storing Vehicle</h3>
+                    <p><strong>Goal:</strong> To suck and store floodwater from roads during heavy rains.</p>
+                    <p><strong>Components:</strong> Arduino Uno, LCD Module, Relay Module, 9V Suction Motor, Ultrasonic Sensor HC-SR04.</p>
+                    <p><strong>Function:</strong> Measures water level using ultrasonic sensor, activates suction motor via relay, and stores excess water.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🚙 Bluetooth-Controlled Robotic Car</h3>
+                    <p><strong>Goal:</strong> Wireless robotic car control using a smartphone app.</p>
+                    <p><strong>Components:</strong> Arduino Uno R3, L293D Motor Driver, HC-05 Bluetooth Module, 18650 Batteries.</p>
+                    <p><strong>Software:</strong> Arduino IDE (C/C++).</p>
+                    <p><strong>Function:</strong> Receives direction commands over Bluetooth and drives motors accordingly.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🏠 Home Security Alarm System</h3>
+                    <p><strong>Goal:</strong> Design and simulate a home intrusion detection system.</p>
+                    <p><strong>Tools:</strong> MATLAB Simulink + Stateflow.</p>
+                    <p><strong>Logic:</strong> A state machine with intrusion detection that triggers an alarm and sets an output 'Police_Called = TRUE'.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🔋 Solar Tracking System</h3>
+                    <p><strong>Goal:</strong> Improve solar panel efficiency by tracking sunlight.</p>
+                    <p><strong>Components:</strong> LDR sensors, Servo Motors, Arduino Controller.</p>
+                    <p><strong>Concept:</strong> Dual-axis tracker adjusts panel orientation based on light intensity differences detected by LDRs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Core Skills</h2>
+            <p>Based on my project work, my technical skills include:</p>
+            <div class="skills-grid">
+                <div class="skill-item">Arduino Uno</div>
+                <div class="skill-item">C/C++ (Embedded)</div>
+                <div class="skill-item">MATLAB & Simulink</div>
+                <div class="skill-item">Stateflow</div>
+                <div class="skill-item">Sensor Integration</div>
+                <div class="skill-item">Ultrasonic Sensors</div>
+                <div class="skill-item">LDR Sensors</div>
+                <div class="skill-item">Bluetooth (HC-05)</div>
+                <div class="skill-item">Motor Control (L293D, Servo)</div>
+                <div class="skill-item">Circuit Design</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out to me via email or connect with me on social platforms.</p>
+            <div class="contact-methods">
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>My Contact Info</h3>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:utkarsha.bisen23@pccoepune.org">utkarsha.bisen23@pccoepune.org</a></p>
+                    <p><i class="fab fa-linkedin"></i> <a href="#" target="_blank">LinkedIn</a> (Add your link)</p>
+                    <p><i class="fab fa-github"></i> <a href="#" target="_blank">GitHub</a> (Add your link)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Utkarsha Bisen. All rights reserved.</p>
+    </footer>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

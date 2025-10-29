@@ -1,0 +1,45 @@
+document.addEventListener("DOMContentLoaded", function() {
+
+    // Contact Form Interactivity
+    const contactForm = document.getElementById("contact-form");
+    const toast = document.getElementById("toast");
+
+    contactForm.addEventListener("submit", function(e) {
+        e.preventDefault(); // Prevents the form from actually submitting
+
+        // Show the toast notification
+        toast.textContent = "Message sent successfully! (Demo)";
+        toast.className = "show";
+
+        // Hide the toast after 3 seconds
+        setTimeout(function() {
+            toast.className = toast.className.replace("show", "");
+        }, 3000);
+
+        // Clear the form fields
+        contactForm.reset();
+    });
+
+    // Active Nav Link Highlighting (Optional but professional)
+    const sections = document.querySelectorAll("section");
+    const navLi = document.querySelectorAll("nav .nav-links li a");
+
+    window.addEventListener("scroll", () => {
+        let current = "";
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            if (pageYOffset >= sectionTop - 100) { // 100px offset
+                current = section.getAttribute("id");
+            }
+        });
+
+        navLi.forEach(a => {
+            a.classList.remove("active");
+            if (a.getAttribute("href") == "#" + current) {
+                a.classList.add("active");
+            }
+        });
+    });
+
+});
